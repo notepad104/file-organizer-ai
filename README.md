@@ -20,7 +20,7 @@ An intelligent CLI tool that organizes your files into logical folders using AWS
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/file-organizer-ai.git
+    git clone https://github.com/notepad104/file-organizer-ai.git
     cd file-organizer-ai
     ```
 
